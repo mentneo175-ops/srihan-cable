@@ -40,7 +40,7 @@ const Features = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Why Choose <span className="gradient-text">Syhan Cable</span>
+            Why Choose <span className="gradient-text">Srihan Cable</span>
           </h2>
           <p className="text-xl text-gray-600">Premium features for the best internet experience</p>
         </motion.div>

@@ -36,7 +36,7 @@ const WhyChooseUs = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            Why Choose <span className="text-yellow-400">Syhan Cable</span>
+            Why Choose <span className="text-yellow-400">Srihan Cable</span>
           </h2>
           <p className="text-xl text-gray-300">Experience the difference with premium features</p>
         </motion.div>

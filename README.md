@@ -1,4 +1,4 @@
-# Syhan Cable Fiber Net - Official Website
+# Srihan Cable Fiber Net - Official Website
 
 A modern, premium broadband ISP website built with React, Vite, Tailwind CSS, and Framer Motion.
 
@@ -75,19 +75,19 @@ The development server runs at `http://localhost:5173/` (or next available port)
 ## 📞 Contact Information
 
 - **Phone:** 9493910451, 9603790069
-- **Email:** info@syhancable.com
+- **Email:** info@srihancable.com
 - **Service Areas:** Hyderabad, Telangana, Andhra Pradesh
 
 ## 📄 License
 
-© 2026 Syhan Cable Fiber Net. All rights reserved.
+© 2026 Srihan Cable Fiber Net. All rights reserved.
 
 ## 🤝 Support
 
 For support and inquiries, contact us via:
 - Phone: 9493910451 / 9603790069
 - WhatsApp: Click the floating button on the website
-- Email: info@syhancable.com
+- Email: info@srihancable.com
 
 ---
 

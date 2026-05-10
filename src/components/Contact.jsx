@@ -47,7 +47,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-gray-600 text-sm">Email Us</p>
-                    <p className="text-gray-900 font-semibold">info@syhancable.com</p>
+                    <p className="text-gray-900 font-semibold">info@srihancable.com</p>
                   </div>
                 </div>
 

@@ -10,7 +10,7 @@ const Footer = () => {
           <div>
             <div className="flex items-center space-x-2 mb-4">
               <Wifi className="w-8 h-8 text-primary" />
-              <span className="text-xl font-bold">Syhan Cable</span>
+              <span className="text-xl font-bold">Srihan Cable</span>
             </div>
             <p className="text-gray-400">
               Ultra-fast broadband internet service provider delivering reliable connectivity across Hyderabad, Telangana, and Andhra Pradesh.
@@ -60,7 +60,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-800 pt-8 text-center text-gray-400">
-          <p>&copy; 2026 Syhan Cable Fiber Net. All rights reserved.</p>
+          <p>&copy; 2026 Srihan Cable Fiber Net. All rights reserved.</p>
         </div>
       </div>
     </footer>

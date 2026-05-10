@@ -32,7 +32,7 @@ const Navbar = () => {
           >
             <Wifi className="w-8 h-8 text-primary" />
             <span className="text-xl font-bold text-gray-900">
-              Syhan Cable Fiber Net
+              Srihan Cable Fiber Net
             </span>
           </motion.div>
 
